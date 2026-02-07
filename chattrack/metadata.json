@@ -1,0 +1,5 @@
+{
+  "name": "CHATTRACK",
+  "description": "A compact and minimalist application to track chatting earnings, manage models, and view detailed performance statistics with local storage persistence.",
+  "requestFramePermissions": []
+}
